@@ -1,0 +1,10 @@
+**/.terraform/
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.DS_Store
+*.pem
+*.pub
+dev_ec2
